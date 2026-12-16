@@ -1,0 +1,61 @@
+{
+  "students": 6607,
+  "models_cv": {
+    "Always the mean": {
+      "rmse": 3.888,
+      "mae": 2.849,
+      "r2": -0.001
+    },
+    "KNN (k=5)": {
+      "rmse": 2.68,
+      "mae": 1.516,
+      "r2": 0.525
+    },
+    "Random forest": {
+      "rmse": 2.406,
+      "mae": 1.212,
+      "r2": 0.617
+    },
+    "Linear regression": {
+      "rmse": 2.018,
+      "mae": 0.485,
+      "r2": 0.729
+    }
+  },
+  "formula": {
+    "constant": 33.35,
+    "weights": {
+      "Hours_Studied": 0.3,
+      "Attendance": 0.2,
+      "Previous_Scores": 0.05,
+      "Tutoring_Sessions": 0.5,
+      "Physical_Activity": 0.25,
+      "Parental_Involvement": 1.0,
+      "Access_to_Resources": 1.0,
+      "Motivation_Level": 0.5,
+      "Family_Income": 0.5,
+      "Teacher_Quality": 0.5,
+      "Peer_Influence": 0.5,
+      "Parental_Education_Level": 0.5,
+      "Distance_from_Home": 0.5,
+      "Extracurricular_Activities": 0.5,
+      "Internet_Access": 1.0,
+      "Learning_Disabilities": -1.0
+    }
+  },
+  "formula_on_test": {
+    "students": 1276,
+    "exact": 0.887,
+    "within_1": 0.993,
+    "r2": 0.73,
+    "r2_without_boosted": 0.991,
+    "boosted": 9,
+    "boosted_share_of_squared_error": 0.975
+  },
+  "boosted_students": {
+    "count": 50,
+    "smallest_gap": 15,
+    "largest_gap": 30,
+    "auc_predicting_them": 0.548
+  }
+}
